@@ -1,0 +1,14 @@
+{
+  "image_format": "png",
+  "image_height": 1903,
+  "image_size": 2126063,
+  "image_url": "https://aka.doubaocdn.com/s/HQ3RIVhdkT",
+  "image_width": 1365,
+  "request_id": "20261230165223D7E0EB11C140CA113ABD",
+  "success": true,
+  "task_id": "amk-tool-remove-image-background-3080044084994",
+  "task_type": "remove-image-background",
+  "usage": {
+    "normalized_usage": 0.00138
+  }
+}

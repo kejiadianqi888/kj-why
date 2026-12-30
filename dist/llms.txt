@@ -1,0 +1,77 @@
+# 微弧氧化电源 · 山东科嘉电气
+
+> why.kjpwr.com 是微弧氧化（MAO / 等离子体电解氧化 PEO）双极性脉冲电源的产品与技术站点，覆盖 400～750 V、30～300 kW，适用铝合金、镁合金、钛合金与铝基复合材料。
+
+站点语言：中文（根目录）/ English（/en/）。所有页面为静态 HTML，无登录、无付费墙。
+
+## 产品
+
+- [MAO-400/30](https://why.kjpwr.com/products/mao-400v-30kw.html): 400V / 30kW，额定 56A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-400/60](https://why.kjpwr.com/products/mao-400v-60kw.html): 400V / 60kW，额定 112A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-400/100](https://why.kjpwr.com/products/mao-400v-100kw.html): 400V / 100kW，额定 188A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-400/150](https://why.kjpwr.com/products/mao-400v-150kw.html): 400V / 150kW，额定 281A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-400/200](https://why.kjpwr.com/products/mao-400v-200kw.html): 400V / 200kW，额定 375A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-400/300](https://why.kjpwr.com/products/mao-400v-300kw.html): 400V / 300kW，额定 562A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-500/30](https://why.kjpwr.com/products/mao-500v-30kw.html): 500V / 30kW，额定 45A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-500/60](https://why.kjpwr.com/products/mao-500v-60kw.html): 500V / 60kW，额定 90A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-500/100](https://why.kjpwr.com/products/mao-500v-100kw.html): 500V / 100kW，额定 150A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-500/150](https://why.kjpwr.com/products/mao-500v-150kw.html): 500V / 150kW，额定 225A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-500/200](https://why.kjpwr.com/products/mao-500v-200kw.html): 500V / 200kW，额定 300A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-500/300](https://why.kjpwr.com/products/mao-500v-300kw.html): 500V / 300kW，额定 450A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-600/30](https://why.kjpwr.com/products/mao-600v-30kw.html): 600V / 30kW，额定 38A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-600/60](https://why.kjpwr.com/products/mao-600v-60kw.html): 600V / 60kW，额定 75A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-600/100](https://why.kjpwr.com/products/mao-600v-100kw.html): 600V / 100kW，额定 125A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-600/150](https://why.kjpwr.com/products/mao-600v-150kw.html): 600V / 150kW，额定 188A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-600/200](https://why.kjpwr.com/products/mao-600v-200kw.html): 600V / 200kW，额定 250A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-600/300](https://why.kjpwr.com/products/mao-600v-300kw.html): 600V / 300kW，额定 375A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-750/30](https://why.kjpwr.com/products/mao-750v-30kw.html): 750V / 30kW，额定 30A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-750/60](https://why.kjpwr.com/products/mao-750v-60kw.html): 750V / 60kW，额定 60A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-750/100](https://why.kjpwr.com/products/mao-750v-100kw.html): 750V / 100kW，额定 100A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-750/150](https://why.kjpwr.com/products/mao-750v-150kw.html): 750V / 150kW，额定 150A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-750/200](https://why.kjpwr.com/products/mao-750v-200kw.html): 750V / 200kW，额定 200A，频率 50-2000Hz，占空比 5-95%。
+- [MAO-750/300](https://why.kjpwr.com/products/mao-750v-300kw.html): 750V / 300kW，额定 300A，频率 50-2000Hz，占空比 5-95%。
+
+## 应用材质
+
+- [铝合金散热器与型材](https://why.kjpwr.com/applications/alu-profile.html): 6063 / 6061 铝合金，膜厚 10～60 μm，硅酸盐 + 磷酸盐复合体系。
+- [铝合金轮毂与制动卡钳](https://why.kjpwr.com/applications/alu-wheel.html): A356 / 6061 铸造与锻造铝合金，膜厚 30～80 μm，铝酸盐 + 硅酸盐体系。
+- [镁合金汽车与3C结构件](https://why.kjpwr.com/applications/mg-auto.html): AZ91D / AM60B 镁合金，膜厚 15～50 μm，磷酸盐 + 氟化物体系。
+- [钛合金医疗植入与航空件](https://why.kjpwr.com/applications/ti-medical.html): TC4 (Ti-6Al-4V) / 纯钛，膜厚 5～30 μm，铝酸盐 + 甘油磷酸钙体系。
+- [铝基复合材料与电子封装](https://why.kjpwr.com/applications/al-sic.html): SiCp/Al、Al-Si 高硅合金，膜厚 20～60 μm，硅酸盐 + 氢氧化钠弱碱体系。
+- [纺织机械铝盘与罗拉](https://why.kjpwr.com/applications/textile-alu.html): 6061 / 7075 铝合金，膜厚 15～40 μm，硅酸盐体系。
+- [建筑与光伏铝型材](https://why.kjpwr.com/applications/building-alu.html): 6063 建筑型材，膜厚 10～30 μm，硅酸盐 + 少量添加剂体系。
+- [阀门泵体与耐磨件](https://why.kjpwr.com/applications/valve-wear.html): ZL 系列铸造铝、铝青铜复合件，膜厚 40～100 μm，铝酸盐厚膜体系。
+
+## 技术文章
+
+- [微弧氧化电源工作原理：从起弧到膜层生长的全过程](https://why.kjpwr.com/technology/principle.html): 微弧氧化（MAO，又称等离子体电解氧化 PEO）是把铝、镁、钛等阀金属置于碱性电解液中，施加高于击穿电压的脉冲电压，使表面发生微区等离子体放电，原位生长陶瓷膜层
+- [为什么微弧氧化要用双极性脉冲电源而不是直流电源](https://why.kjpwr.com/technology/bipolar-vs-dc.html): 直流电源能起弧，但很难把膜层做致密。工业上稳定的微弧氧化线几乎都采用双极性脉冲输出，原因在于负半周承担了膜层修复、抑制弧光与降低粗糙度三项不可替代的作用。
+- [电压、电流密度与膜层厚度的对应关系（附工艺窗口表）](https://why.kjpwr.com/technology/voltage-current-thickness.html): 微弧氧化的膜厚不是靠时间单一决定，而是电压、电流密度与时间三者共同作用。理解三者的换算关系，才能在给定膜厚目标下反推电源规格与工艺参数。
+- [脉冲频率与占空比怎么选：膜层质量与效率的平衡点](https://why.kjpwr.com/technology/frequency-duty.html): 频率决定单位时间内放电次数，占空比决定单次放电的能量宽度。两者组合起来，等价于控制“单脉冲能量”——这是微弧氧化电源最核心的工艺旋钮。
+- [电解液体系与电源参数的匹配：硅酸盐、磷酸盐、铝酸盐怎么配](https://why.kjpwr.com/technology/electrolyte.html): 同一台电源在不同电解液里的表现差别很大。电解液电导率决定起弧电压高低，体系成分决定膜层相组成，而电源的电压上限与恒流能力必须与这两者匹配。
+- [铝合金微弧氧化工艺窗口：从 6063 型材到 7075 航空铝](https://why.kjpwr.com/technology/aluminium-window.html): 铝合金牌号不同，起弧电压与膜层生长速率差别明显。6 系通用性最好，7 系强度高但易过烧，铸造铝含硅量高、起弧不均。电源参数需要按牌号分档管理。
+- [镁合金微弧氧化：窄工艺窗口下的电源控制要点](https://why.kjpwr.com/technology/magnesium.html): 镁的化学活性远高于铝，起弧电压只有 150～250 V，但放电更剧烈，工艺窗口窄。镁合金微弧氧化对电源的第一要求不是功率，而是单脉冲能量的精细可控。
+- [钛合金微弧氧化：高压小电流下的生物陶瓷膜制备](https://why.kjpwr.com/technology/titanium.html): 钛合金微弧氧化电压高、电流小，膜层厚度通常只有 5～30 μm，但对膜层孔隙率与元素组成的要求远高于铝镁。电源需要在 600～900 V 高压段稳定输出。
+- [微弧氧化的能耗账：电源效率、单位电耗与降本路径](https://why.kjpwr.com/technology/energy.html): 微弧氧化常被诟病“电老虎”。实际单位电耗取决于膜厚目标、电流密度与电源效率三者的组合，把电源效率从 88% 提到 94%，单件电费可降 6% 以上。
+- [大功率微弧氧化电源的散热设计：风冷、水冷与温升控制](https://why.kjpwr.com/technology/cooling.html): 微弧氧化是长时间满载工艺，单件处理 30～120 min，电源几乎全程运行在额定电流附近。散热设计不到位，夏季高温时段就会出现降载保护，直接影响产能。
+- [恒流、恒压、恒功率：三种控制模式在微弧氧化中怎么选](https://why.kjpwr.com/technology/control-mode.html): 同一台微弧氧化电源通常提供恒流、恒压与恒功率三种模式。选错模式不会立刻报错，但膜层一致性会在批量生产中慢慢暴露。
+- [微弧氧化膜层硬度与耐磨性怎么测：方法、取样与判据](https://why.kjpwr.com/technology/hardness-test.html): 膜层硬度报告上写 2000 HV 并不稀奇，关键是测法一致。微弧氧化陶瓷层薄且脆，载荷选错、取样位置不对，同一工件能测出相差一倍的数据。
+- [膜层耐盐雾与绝缘性能：从 48 h 到 720 h 的工艺差异](https://why.kjpwr.com/technology/corrosion.html): 同样是微弧氧化，盐雾结果可以从 48 h 到 720 h 相差十几倍。差距不在设备品牌，而在膜厚、孔隙封闭与电源波形的组合细节。
+- [挂具与夹具设计：决定同槽膜层均匀性的隐形变量](https://why.kjpwr.com/technology/fixture.html): 同一条产线、同一套参数，换一副挂具就出现膜厚差与色差，这类问题在微弧氧化现场非常常见。挂具的接触电阻与电场屏蔽，往往比电源参数影响更大。
+- [微弧氧化常见缺陷排查：烧蚀、局部不生长、色差与剥落](https://why.kjpwr.com/technology/defects.html): 微弧氧化的缺陷大多有明确的电学或工艺成因。按“先电后液、先接触后参数”的顺序排查，通常半小时内能定位。
+- [微弧氧化电源日常维护清单：让设备稳定跑五年](https://why.kjpwr.com/technology/maintenance.html): 微弧氧化电源长期在高湿、含碱雾的环境里满载运行，故障大多不是元件寿命到了，而是维护缺位。按清单执行，五年内大修一次通常足够。
+
+## 常见问题
+
+- 微弧氧化电源和普通直流电源、脉冲电源有什么区别？：微弧氧化需要电压超过膜层击穿阈值（铝合金约 350～450 V），并在起弧后维持稳定的微区放电。普通直流电源难以提供足够的瞬时能量与负向修复能力，膜层粗糙、孔隙率高；专用微弧氧化电源采用双极性脉冲拓扑，电压、频率、占空比与正负比均可独立设定，并具备恒流限幅与快速灭弧。
+- 你们的电源能覆盖哪些材质和膜厚？：铝合金常规 10～100 μm，镁合金 15～50 μm，钛合金 5～30 μm。电压档位覆盖 0～750 V，功率覆盖 30～300 kW，可按单槽工件总面积与电流密度反推容量，超出标准档位可做非标定制。
+- 一台电源能带多大面积的工件？：按电流密度 1～3 A/dm² 计算，100 kW/600 V 机型（额定约 125 A）可带 40～120 dm²；实际还要考虑挂具接触、槽体散热与电解液循环，建议按计算值的 1.3 倍留余量。
+- 双极性电源的正负比可以调吗？为什么重要？：可以，通常在 1:0.1～1:1 连续可调。负向脉冲打断正向放电形成的孔道、抑制同一位置连续放电，是提升膜层致密度与均匀性的关键；比例过高会降低生长速度，过低则孔隙率上升。
+- 电源效率大概多少？长期运行电费怎么估？：高频 IGBT 机型整机效率 92%～95%。按 100 kW、每天 16 h、年 300 天估算，效率每提升 6 个百分点，年省电约 3.3 万 kWh，可按当地电价折算。
+- 交货期和售后怎么安排？：标准机型 25～35 个工作日，非标机型 45～60 个工作日。质保期 12 个月，提供出厂参数档案、远程诊断与现场调试配合；易损件（风扇、电容、接触器）建议现场常备。
+- 现场需要准备什么条件？：电源需独立配电回路，容量按额定功率 1.2 倍配置；进风口与槽体酸雾保持距离，环境温度 0～40 ℃；水冷机型需准备 25～30 ℃ 循环冷却水，流量按每 kW 损耗 0.6 L/min。
+- 可以先做试片验证再定机型吗？：可以。提供工件材质、牌号、目标膜厚与单槽装载量，我们先按电流密度反推容量并给出试片参数建议；试片结果确认后再锁定机型与配置。
+
+## 联系
+
+电话 15820090586，邮箱 15820090586@163.com，地址 山东省济南市章丘区世纪大道1617号。

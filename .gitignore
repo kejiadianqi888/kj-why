@@ -1,0 +1,5 @@
+assets/raw/
+assets/png/
+__pycache__/
+*.pyc
+shot.py

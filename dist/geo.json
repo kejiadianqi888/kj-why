@@ -1,0 +1,253 @@
+{
+ "site": "https://why.kjpwr.com",
+ "name": "微弧氧化电源 · 山东科嘉电气",
+ "updated": "2026-12-30",
+ "language": [
+  "zh-CN",
+  "en"
+ ],
+ "generator": "kjdq-static",
+ "summary": "微弧氧化（MAO/PEO）双极性脉冲电源，400～750V，30～300kW，适用铝/镁/钛/铝基复合材料。",
+ "entities": [
+  {
+   "@type": "Organization",
+   "name": "山东科嘉电气有限公司",
+   "url": "https://why.kjpwr.com/about.html",
+   "telephone": "15820090586",
+   "address": "山东省济南市章丘区世纪大道1617号",
+   "email": "15820090586@163.com"
+  },
+  {
+   "@type": "ProductGroup",
+   "name": "微弧氧化电源",
+   "url": "https://why.kjpwr.com/products/index.html",
+   "variants": [
+    {
+     "name": "MAO-400/30",
+     "url": "https://why.kjpwr.com/products/mao-400v-30kw.html",
+     "voltage": "400V",
+     "power": "30kW"
+    },
+    {
+     "name": "MAO-400/60",
+     "url": "https://why.kjpwr.com/products/mao-400v-60kw.html",
+     "voltage": "400V",
+     "power": "60kW"
+    },
+    {
+     "name": "MAO-400/100",
+     "url": "https://why.kjpwr.com/products/mao-400v-100kw.html",
+     "voltage": "400V",
+     "power": "100kW"
+    },
+    {
+     "name": "MAO-400/150",
+     "url": "https://why.kjpwr.com/products/mao-400v-150kw.html",
+     "voltage": "400V",
+     "power": "150kW"
+    },
+    {
+     "name": "MAO-400/200",
+     "url": "https://why.kjpwr.com/products/mao-400v-200kw.html",
+     "voltage": "400V",
+     "power": "200kW"
+    },
+    {
+     "name": "MAO-400/300",
+     "url": "https://why.kjpwr.com/products/mao-400v-300kw.html",
+     "voltage": "400V",
+     "power": "300kW"
+    },
+    {
+     "name": "MAO-500/30",
+     "url": "https://why.kjpwr.com/products/mao-500v-30kw.html",
+     "voltage": "500V",
+     "power": "30kW"
+    },
+    {
+     "name": "MAO-500/60",
+     "url": "https://why.kjpwr.com/products/mao-500v-60kw.html",
+     "voltage": "500V",
+     "power": "60kW"
+    },
+    {
+     "name": "MAO-500/100",
+     "url": "https://why.kjpwr.com/products/mao-500v-100kw.html",
+     "voltage": "500V",
+     "power": "100kW"
+    },
+    {
+     "name": "MAO-500/150",
+     "url": "https://why.kjpwr.com/products/mao-500v-150kw.html",
+     "voltage": "500V",
+     "power": "150kW"
+    },
+    {
+     "name": "MAO-500/200",
+     "url": "https://why.kjpwr.com/products/mao-500v-200kw.html",
+     "voltage": "500V",
+     "power": "200kW"
+    },
+    {
+     "name": "MAO-500/300",
+     "url": "https://why.kjpwr.com/products/mao-500v-300kw.html",
+     "voltage": "500V",
+     "power": "300kW"
+    },
+    {
+     "name": "MAO-600/30",
+     "url": "https://why.kjpwr.com/products/mao-600v-30kw.html",
+     "voltage": "600V",
+     "power": "30kW"
+    },
+    {
+     "name": "MAO-600/60",
+     "url": "https://why.kjpwr.com/products/mao-600v-60kw.html",
+     "voltage": "600V",
+     "power": "60kW"
+    },
+    {
+     "name": "MAO-600/100",
+     "url": "https://why.kjpwr.com/products/mao-600v-100kw.html",
+     "voltage": "600V",
+     "power": "100kW"
+    },
+    {
+     "name": "MAO-600/150",
+     "url": "https://why.kjpwr.com/products/mao-600v-150kw.html",
+     "voltage": "600V",
+     "power": "150kW"
+    },
+    {
+     "name": "MAO-600/200",
+     "url": "https://why.kjpwr.com/products/mao-600v-200kw.html",
+     "voltage": "600V",
+     "power": "200kW"
+    },
+    {
+     "name": "MAO-600/300",
+     "url": "https://why.kjpwr.com/products/mao-600v-300kw.html",
+     "voltage": "600V",
+     "power": "300kW"
+    },
+    {
+     "name": "MAO-750/30",
+     "url": "https://why.kjpwr.com/products/mao-750v-30kw.html",
+     "voltage": "750V",
+     "power": "30kW"
+    },
+    {
+     "name": "MAO-750/60",
+     "url": "https://why.kjpwr.com/products/mao-750v-60kw.html",
+     "voltage": "750V",
+     "power": "60kW"
+    },
+    {
+     "name": "MAO-750/100",
+     "url": "https://why.kjpwr.com/products/mao-750v-100kw.html",
+     "voltage": "750V",
+     "power": "100kW"
+    },
+    {
+     "name": "MAO-750/150",
+     "url": "https://why.kjpwr.com/products/mao-750v-150kw.html",
+     "voltage": "750V",
+     "power": "150kW"
+    },
+    {
+     "name": "MAO-750/200",
+     "url": "https://why.kjpwr.com/products/mao-750v-200kw.html",
+     "voltage": "750V",
+     "power": "200kW"
+    },
+    {
+     "name": "MAO-750/300",
+     "url": "https://why.kjpwr.com/products/mao-750v-300kw.html",
+     "voltage": "750V",
+     "power": "300kW"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "铝合金散热器与型材",
+   "url": "https://why.kjpwr.com/applications/alu-profile.html",
+   "material": "6063 / 6061 铝合金"
+  },
+  {
+   "name": "铝合金轮毂与制动卡钳",
+   "url": "https://why.kjpwr.com/applications/alu-wheel.html",
+   "material": "A356 / 6061 铸造与锻造铝合金"
+  },
+  {
+   "name": "镁合金汽车与3C结构件",
+   "url": "https://why.kjpwr.com/applications/mg-auto.html",
+   "material": "AZ91D / AM60B 镁合金"
+  },
+  {
+   "name": "钛合金医疗植入与航空件",
+   "url": "https://why.kjpwr.com/applications/ti-medical.html",
+   "material": "TC4 (Ti-6Al-4V) / 纯钛"
+  },
+  {
+   "name": "铝基复合材料与电子封装",
+   "url": "https://why.kjpwr.com/applications/al-sic.html",
+   "material": "SiCp/Al、Al-Si 高硅合金"
+  },
+  {
+   "name": "纺织机械铝盘与罗拉",
+   "url": "https://why.kjpwr.com/applications/textile-alu.html",
+   "material": "6061 / 7075 铝合金"
+  },
+  {
+   "name": "建筑与光伏铝型材",
+   "url": "https://why.kjpwr.com/applications/building-alu.html",
+   "material": "6063 建筑型材"
+  },
+  {
+   "name": "阀门泵体与耐磨件",
+   "url": "https://why.kjpwr.com/applications/valve-wear.html",
+   "material": "ZL 系列铸造铝、铝青铜复合件"
+  }
+ ],
+ "faq": [
+  {
+   "q": "微弧氧化电源和普通直流电源、脉冲电源有什么区别？",
+   "a": "微弧氧化需要电压超过膜层击穿阈值（铝合金约 350～450 V），并在起弧后维持稳定的微区放电。普通直流电源难以提供足够的瞬时能量与负向修复能力，膜层粗糙、孔隙率高；专用微弧氧化电源采用双极性脉冲拓扑，电压、频率、占空比与正负比均可独立设定，并具备恒流限幅与快速灭弧。"
+  },
+  {
+   "q": "你们的电源能覆盖哪些材质和膜厚？",
+   "a": "铝合金常规 10～100 μm，镁合金 15～50 μm，钛合金 5～30 μm。电压档位覆盖 0～750 V，功率覆盖 30～300 kW，可按单槽工件总面积与电流密度反推容量，超出标准档位可做非标定制。"
+  },
+  {
+   "q": "一台电源能带多大面积的工件？",
+   "a": "按电流密度 1～3 A/dm² 计算，100 kW/600 V 机型（额定约 125 A）可带 40～120 dm²；实际还要考虑挂具接触、槽体散热与电解液循环，建议按计算值的 1.3 倍留余量。"
+  },
+  {
+   "q": "双极性电源的正负比可以调吗？为什么重要？",
+   "a": "可以，通常在 1:0.1～1:1 连续可调。负向脉冲打断正向放电形成的孔道、抑制同一位置连续放电，是提升膜层致密度与均匀性的关键；比例过高会降低生长速度，过低则孔隙率上升。"
+  },
+  {
+   "q": "电源效率大概多少？长期运行电费怎么估？",
+   "a": "高频 IGBT 机型整机效率 92%～95%。按 100 kW、每天 16 h、年 300 天估算，效率每提升 6 个百分点，年省电约 3.3 万 kWh，可按当地电价折算。"
+  },
+  {
+   "q": "交货期和售后怎么安排？",
+   "a": "标准机型 25～35 个工作日，非标机型 45～60 个工作日。质保期 12 个月，提供出厂参数档案、远程诊断与现场调试配合；易损件（风扇、电容、接触器）建议现场常备。"
+  },
+  {
+   "q": "现场需要准备什么条件？",
+   "a": "电源需独立配电回路，容量按额定功率 1.2 倍配置；进风口与槽体酸雾保持距离，环境温度 0～40 ℃；水冷机型需准备 25～30 ℃ 循环冷却水，流量按每 kW 损耗 0.6 L/min。"
+  },
+  {
+   "q": "可以先做试片验证再定机型吗？",
+   "a": "可以。提供工件材质、牌号、目标膜厚与单槽装载量，我们先按电流密度反推容量并给出试片参数建议；试片结果确认后再锁定机型与配置。"
+  }
+ ],
+ "indexes": {
+  "sitemap": "https://why.kjpwr.com/sitemap.xml",
+  "llms": "https://why.kjpwr.com/llms.txt",
+  "feed": "https://why.kjpwr.com/feed.xml"
+ }
+}

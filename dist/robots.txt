@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /assets/raw/
+Disallow: /assets/png/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+Sitemap: https://why.kjpwr.com/sitemap.xml
+Sitemap: https://why.kjpwr.com/sitemap-pages.xml
