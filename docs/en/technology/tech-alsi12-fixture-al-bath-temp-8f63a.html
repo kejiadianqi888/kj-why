@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AlSi12 高硅铝在工装夹具上的微弧氧化：槽液温度与冷却参数与电源要点 | KJDQ</title>
+<meta name="description" content="把AlSi12高硅铝用到工装夹具上，核心问题不是能不能做，而是参数窗口能不能锁定。硅相比例高，膜层连续性依赖双极性交替输出；结合槽液温度与冷却，本篇把起弧区间、生长参数、缺陷判据与选型余量整理成可对照的口径，方便工艺、设备与采购三方用同一套数字沟通。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://why.kjpwr.com/en/technology/tech-alsi12-fixture-al-bath-temp-8f63a.html">
+<link rel="alternate" hreflang="en" href="https://why.kjpwr.com/en/technology/tech-alsi12-fixture-al-bath-temp-8f63a.html">
+<link rel="alternate" hreflang="zh-CN" href="https://why.kjpwr.com/technology/tech-alsi12-fixture-al-bath-temp-8f63a.html">
+<link rel="alternate" hreflang="x-default" href="https://why.kjpwr.com/technology/tech-alsi12-fixture-al-bath-temp-8f63a.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Micro-arc Oxidation Power Supply · KJDQ">
+<meta property="og:title" content="AlSi12 高硅铝在工装夹具上的微弧氧化：槽液温度与冷却参数与电源要点 | KJDQ">
+<meta property="og:description" content="把AlSi12高硅铝用到工装夹具上，核心问题不是能不能做，而是参数窗口能不能锁定。硅相比例高，膜层连续性依赖双极性交替输出；结合槽液温度与冷却，本篇把起弧区间、生长参数、缺陷判据与选型余量整理成可对照的口径，方便工艺、设备与采购三方用同一套数字沟通。">
+<meta property="og:url" content="https://why.kjpwr.com/en/technology/tech-alsi12-fixture-al-bath-temp-8f63a.html">
+<meta property="og:image" content="https://why.kjpwr.com/assets/webp/p03-1200.webp">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AlSi12 高硅铝在工装夹具上的微弧氧化：槽液温度与冷却参数与电源要点 | KJDQ">
+<meta name="twitter:description" content="把AlSi12高硅铝用到工装夹具上，核心问题不是能不能做，而是参数窗口能不能锁定。硅相比例高，膜层连续性依赖双极性交替输出；结合槽液温度与冷却，本篇把起弧区间、生长参数、缺陷判据与选型余量整理成可对照的口径，方便工艺、设备与采购三方用同一套数字沟通。">
+<meta name="twitter:image" content="https://why.kjpwr.com/assets/webp/p03-1200.webp">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Micro-arc Oxidation Power Supply · KJDQ">
+<style>
+:root{--ink:#13201e;--ink2:#45524f;--brand:#0d6a5e;--brand2:#0a4a43;--accent:#c8802a;--line:#e2e9e7;--bg:#f5f8f7;--white:#fff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+header.hd{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd-in{max-width:1200px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;color:var(--brand2);font-size:17px;letter-spacing:.5px;white-space:nowrap}
+.logo b{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#12897a);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:800}
+nav.nv{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.nv a{padding:8px 12px;border-radius:8px;color:var(--ink2);font-size:15px}
+nav.nv a:hover{background:#eef5f3;color:var(--brand)}
+nav.nv a.on{color:var(--brand);font-weight:600;background:#eaf4f1}
+.lang{margin-left:6px;font-size:14px;border:1px solid var(--line);border-radius:20px;padding:6px 12px;color:var(--ink2)}
+.lang:hover{border-color:var(--brand);color:var(--brand)}
+.hero{background:radial-gradient(900px 400px at 15% 0%,rgba(32,160,140,.35),transparent 60%),radial-gradient(700px 380px at 85% 20%,rgba(200,128,42,.28),transparent 62%),linear-gradient(135deg,#07211f,#0a342e 55%,#0e4239);color:#fff;padding:64px 0 52px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(28px,3.4vw,44px);line-height:1.25;margin:0 0 14px;letter-spacing:.5px}
+.hero h1 span{color:#f0b25e}
+.hero p{color:#cfe3de;font-size:17px;margin:0 0 22px;max-width:36em}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px}
+.btn.p{background:linear-gradient(135deg,#d3903f,#b9711f);color:#fff;box-shadow:0 8px 20px rgba(180,110,25,.28)}
+.btn.g{border:1px solid rgba(255,255,255,.35);color:#fff}
+.btn.g:hover{background:rgba(255,255,255,.1);color:#fff}
+.hero-img{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:14px}
+.hero-img img{margin:0 auto;max-height:420px;width:auto}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{background:#fff;padding:22px 16px;text-align:center}
+.stats strong{display:block;font-size:26px;color:var(--brand);letter-spacing:.5px}
+.stats small{color:var(--ink2);font-size:13px}
+section{padding:58px 0}
+section.alt{background:#fff}
+.t{display:flex;align-items:flex-end;gap:14px;margin-bottom:26px}
+.t h2{margin:0;font-size:clamp(22px,2.4vw,30px);letter-spacing:.5px}
+.t h2:before{content:"";display:inline-block;width:6px;height:22px;background:var(--accent);border-radius:3px;margin-right:10px;vertical-align:-2px}
+.t p{margin:0 0 4px;color:var(--ink2);font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(13,60,52,.10);border-color:#cfe0db}
+.card .ph{background:linear-gradient(180deg,#f2f6f4,#e9f0ee);padding:16px;display:grid;place-items:center;min-height:210px}
+.card .ph img{max-height:200px;width:auto;object-fit:contain}
+.card .bd{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{margin:0;font-size:17px;line-height:1.45}
+.card .spec{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:.3px}
+.card p{margin:0;color:var(--ink2);font-size:14px;line-height:1.65}
+.card .more{margin-top:auto;font-size:14px;color:var(--brand);font-weight:600}
+.chip{display:inline-block;padding:5px 12px;border-radius:20px;background:#e9f3f0;color:var(--brand2);font-size:13px;margin:0 6px 8px 0}
+.spec-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14.5px}
+.spec-table th,.spec-table td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left}
+.spec-table th{background:#edf4f2;color:#22453f;font-weight:600;white-space:nowrap}
+.spec-table tr:last-child td{border-bottom:0}
+.spec-table td b{color:var(--brand2)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 16px}
+.step i{display:block;font-style:normal;font-weight:800;color:#c9d9d5;font-size:26px;line-height:1}
+.step h4{margin:8px 0 6px;font-size:15px}
+.step p{margin:0;color:var(--ink2);font-size:13.5px;line-height:1.6}
+.post{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.post h3{margin:0 0 8px;font-size:16.5px}
+.post .dt{color:#8a9894;font-size:12.5px;margin-bottom:8px;display:block}
+.post p{margin:0;color:var(--ink2);font-size:14px}
+.prose{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,44px)}
+.prose h1{margin:0 0 10px;font-size:clamp(24px,2.8vw,34px);line-height:1.35}
+.prose .meta{color:#8a9894;font-size:13px;margin-bottom:22px}
+.prose h2{font-size:20px;margin:30px 0 12px;padding-left:12px;border-left:4px solid var(--accent)}
+.prose p{margin:0 0 15px;color:#2c3a37;font-size:16px;line-height:1.9}
+.prose ul{margin:0 0 18px;padding-left:22px;color:#2c3a37}
+.prose li{margin-bottom:8px}
+.bc{font-size:13px;color:#8a9894;margin:18px 0 14px}
+.bc a{color:#8a9894}
+.bc a:hover{color:var(--brand)}
+.pager{display:flex;justify-content:space-between;gap:20px;margin-top:26px}
+.pager a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;max-width:48%}
+.cta{background:linear-gradient(135deg,#0a3a34,#0f5b4f);color:#fff;border-radius:18px;padding:38px clamp(20px,4vw,48px);display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center}
+.cta h2{margin:0 0 8px;font-size:26px}
+.cta p{margin:0;color:#cfe3de}
+form.inq{display:grid;gap:12px}
+form.inq input,form.inq textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:9px;font:15px/1.6 inherit}
+form.inq textarea{min-height:100px;resize:vertical}
+form.inq button{padding:12px 18px;border:0;border-radius:9px;background:linear-gradient(135deg,#d3903f,#b9711f);color:#fff;font-size:15px;font-weight:600;cursor:pointer}
+footer.ft{background:#0a2723;color:#a9c2bd;padding:46px 0 26px;margin-top:10px;font-size:14px}
+.ft-in{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px}
+.ft h4{color:#fff;margin:0 0 10px;font-size:15px}
+.ft a{color:#a9c2bd}
+.ft a:hover{color:#f0b25e}
+.ft .idx{border-top:1px solid #1c3f39;margin-top:26px;padding-top:18px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12.5px;color:#7fa39c}
+.svc{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.svc .box{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 26px rgba(6,40,35,.16);padding:10px 14px;font-size:13.5px;color:var(--ink)}
+.svc .box b{color:var(--brand);display:block;font-size:12px}
+.svc a.top{width:42px;height:42px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:18px;box-shadow:0 8px 18px rgba(13,106,94,.3)}
+.mob-btn{display:none}
+@media(max-width:980px){
+ .hero .wrap{grid-template-columns:1fr}
+ .grid3,.grid4{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:repeat(2,1fr)}
+ .ft-in{grid-template-columns:1fr 1fr}
+ nav.nv{display:none}
+ .mob-btn{margin-left:auto;display:inline-block;border:1px solid var(--line);border-radius:9px;padding:6px 11px;font-size:14px;background:#fff;white-space:nowrap}
+ .lang{margin-left:0;padding:5px 9px;font-size:13px}
+ .logo span{display:none}
+ .logo{font-size:16px}
+ .cta{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ .grid3,.grid4,.grid2,.steps{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .ft-in{grid-template-columns:1fr}
+ .svc .box{display:none}
+ .hero{padding:40px 0 36px}
+ .hero-img img{max-height:46vh;width:auto}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "AlSi12 高硅铝在工装夹具上的微弧氧化：槽液温度与冷却参数与电源要点", "description": "把AlSi12高硅铝用到工装夹具上，核心问题不是能不能做，而是参数窗口能不能锁定。硅相比例高，膜层连续性依赖双极性交替输出；结合槽液温度与冷却，本篇把起弧区间、生长参数、缺陷判据与选型余量整理成可对照的口径，方便工艺、设备与采购三方用同一套数字沟通。", "url": "https://why.kjpwr.com/technology/tech-alsi12-fixture-al-bath-temp-8f63a.html", "datePublished": "2026-10-31", "dateModified": "2026-10-31", "keywords": "AlSi12 高硅铝 工装夹具 槽液温度与冷却 科嘉电气", "author": {"@type": "Organization", "name": "山东科嘉电气有限公司"}, "publisher": {"@type": "Organization", "name": "山东科嘉电气有限公司"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Shandong Kejia Electric Co., Ltd.", "alternateName": "山东科嘉电气有限公司", "url": "https://why.kjpwr.com/en/", "logo": "https://why.kjpwr.com/assets/webp/p02-760.webp", "description": "Manufacturer of bipolar pulse power supplies for micro-arc oxidation (MAO/PEO)", "telephone": "+86-15820090586", "email": "15820090586@163.com", "address": {"@type": "PostalAddress", "streetAddress": "No.1617 Shiji Avenue", "addressLocality": "Zhangqiu District, Jinan", "addressRegion": "Shandong", "addressCountry": "CN"}, "sameAs": []}</script>
+</head>
+<body><header class="hd"><div class="hd-in">
+<a class="logo" href="/en/index.html"><b>K</b>KJDQ<span style="font-weight:400;font-size:13px;color:#6b7b77">｜MAO Power</span></a>
+<button class="mob-btn" onclick="this.parentNode.querySelector('.nv').style.display=this.parentNode.querySelector('.nv').style.display=='flex'?'none':'flex';">Menu</button>
+<nav class="nv"><a href="/en/index.html">Home</a><a href="/en/products/index.html">Products</a><a href="/en/applications/index.html">Applications</a><a href="/en/technology/index.html" class="on">Technology</a><a href="/en/about.html">About</a><a href="/en/contact.html">Contact</a></nav>
+<a class="lang" href="/index.html">中文</a>
+</div></header><div class="wrap"><div class="bc"><a href="/en/index.html">Home</a> / <a href="/en/technology/index.html">Technology</a> / AlSi12 高硅铝在工装夹具上的微弧氧化：槽液温度与冷却参数与电源要点</div><div class="prose"><h1>AlSi12 高硅铝在工装夹具上的微弧氧化：槽液温度与冷却参数与电源要点</h1><div class="meta">Updated 2026-10-31</div><p>For fixture jig, the AlSi12 high-silicon aluminium process has to balance coating performance and throughput. 硅相比例高, 膜层连续性依赖双极性交替输出. In terms of bath temperature and cooling, the voltage band, current density and pulse ratio decide whether the arcs start evenly and whether the layer stays dense. The following sections break it down by material and part geometry.</p><h2>Process notes and parameters</h2><p>Starting coupon range: arc voltage about {arc} V, working voltage in {work} V, current density {cd} A/dm2, target thickness {thick} um in {bath_en}. Begin at the lower current, check that the spark points are dense and even, then rise to working current so the inrush does not burn the contact.</p><p>Capacity is sized from total tank area x current density x 1.3 headroom. For {en_mat} on {en_part}, use {cd} A/dm2 and {thick} um target. The voltage ceiling must cover the {work} V working band; sizing on average power alone risks running short at arc start. Standard units cover 400-750 V, 30-300 kW, with custom builds outside that range.</p><p>Run four stages: low current ramp-up for arc start, constant-current growth, an energy-limit hold for target thickness, and a 20-30% reduced-voltage finish. Fix duty cycle first (15-25%), then frequency (300-800 Hz), then fine-tune voltage. The negative half-cycle interrupts discharge channels and spreads the sparks; positive-to-negative ratio sits in 1:0.1 to 1:1.</p><h2>Defects and shop-floor issues</h2><p>Change one variable at a time on the line. Red heat or pops mean pulse energy is too high; drop duty or raise frequency. Sparse arcs and slow growth mean raise voltage or extend the positive pulse. Save each recipe so changeover calls the approved profile instead of relying on operator memory.</p><p>Defects follow an electrical-first, then bath, then contact order. Local pits come from energy, poor contact or sharp-edge field concentration; bare spots come from jig shielding or trapped gaps; streaks on long parts come from uneven field or bath circulation. Record hardness at 50-100 g over five points, measure thickness metallographically, and compare salt spray only with the same sealing and sampling method.</p><p>Lock the recipe before optimizing it: one material, one bath, one fixture, repeatable results, then push the numbers. Most line issues are drift issues rather than capability issues. Provide grade, part area, load per tank, target thickness and cycle time for a sizing quote that includes current accuracy, arc quenching and cooling.</p><h2>Selection and commissioning</h2></div></div><footer class="ft"><div class="wrap"><div class="ft-in"><div><h4>Shandong Kejia Electric Co., Ltd.</h4><p style="margin:0 0 8px">Bipolar pulse supplies for micro-arc oxidation, 400-750 V, 30-300 kW.</p><p style="margin:0">Tel / WhatsApp: +86 158 2009 0586<br>Email: <a href="mailto:15820090586@163.com">15820090586@163.com</a></p></div>
+<div><h4>Products</h4><p style="margin:0"><a href="/en/products/index.html">All products</a><br><a href="/en/products/mao-600v-100kw.html">600V/100kW</a><br><a href="/en/products/mao-750v-200kw.html">750V/200kW</a></p></div>
+<div><h4>Resources</h4><p style="margin:0"><a href="/en/technology/index.html">Technology</a><br><a href="/en/applications/index.html">Applications</a><br><a href="/en/faq.html">FAQ</a><br><a href="/sitemap.html">Sitemap</a></p></div>
+<div><h4>Company</h4><p style="margin:0"><a href="/en/about.html">About</a><br><a href="/en/contact.html">Contact</a><br><a href="/llms.txt">llms.txt</a></p></div></div>
+<div class="idx"><span>No.1617 Shiji Avenue, Zhangqiu District, Jinan, Shandong, China</span><span>Data index: <a href="/sitemap.xml">sitemap.xml</a> · <a href="/llms.txt">llms.txt</a> · <a href="/geo.json">geo.json</a> · <a href="/ai.txt">ai.txt</a> · <a href="/feed.xml">feed.xml</a></span></div>
+</div></footer><div class="svc"><div class="box"><b>Sales / WhatsApp</b>+86 158 2009 0586</div>
+<div class="box"><b>Email</b><a href="mailto:15820090586@163.com">15820090586@163.com</a></div><a class="top" href="#top" title="Back to top">↑</a></div></body></html>

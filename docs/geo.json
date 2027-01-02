@@ -1,7 +1,7 @@
 {
  "site": "https://why.kjpwr.com",
  "name": "微弧氧化电源 · 山东科嘉电气",
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "language": [
   "zh-CN",
   "en"
@@ -211,6 +211,12 @@
    "material": "ZL 系列铸造铝、铝青铜复合件"
   }
  ],
+ "articles": {
+  "technology": 9327,
+  "news": 681,
+  "technology_index": "https://why.kjpwr.com/technology/index.html",
+  "news_index": "https://why.kjpwr.com/news/index.html"
+ },
  "faq": [
   {
    "q": "微弧氧化电源和普通直流电源、脉冲电源有什么区别？",
